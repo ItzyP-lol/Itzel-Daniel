@@ -294,7 +294,7 @@ body {
    A comma between selectors means "apply this to BOTH". */
 .config-panel,
 .chat-container {
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02)), var(--surface); /* A faint white sheen fading from top to bottom (180deg), on top of the surface color. */
+    background: linear-gradient(180deg, rgba(18, 83, 173, 0.06), rgba(255, 255, 255, 0.02)), var(--surface); /* A faint white sheen fading from top to bottom (180deg), on top of the surface color. */
     border: 1px solid var(--border); /* A thin outline around the card. */
     border-radius: 20px;        /* Rounded corners. 0 = sharp corners, bigger = rounder. */
     box-shadow: var(--shadow);  /* The shadow under the card. */
