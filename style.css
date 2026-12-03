@@ -85,15 +85,15 @@
    Change a variable once here, and every place that uses it changes. */
 :root {
     /* ----- Your assistant's main colors ----- */
-    --primary-color: #ffffff;   /* Main brand color (deep violet). Used in the header gradient, user message bubbles, buttons, the outline around a box you click into, and the 1st typing dot. */
-    --secondary-color: #afaeae; /* Partner color (almost black). It is the second half of every gradient (header, user bubbles, buttons) and the 2nd typing dot. Try a bright color like #e05cc8 (pink) for a bolder look. */
-    --accent: #55ff00;          /* Highlight color (sunny yellow). Used for headings inside the bot's replies and the 3rd typing dot. */
+    --primary-color: #ffd2d2;   /* Main brand color (deep violet). Used in the header gradient, user message bubbles, buttons, the outline around a box you click into, and the 1st typing dot. */
+    --secondary-color: #f1b7b7; /* Partner color (almost black). It is the second half of every gradient (header, user bubbles, buttons) and the 2nd typing dot. Try a bright color like #e05cc8 (pink) for a bolder look. */
+    --accent: #f10707;          /* Highlight color (sunny yellow). Used for headings inside the bot's replies and the 3rd typing dot. */
 
     /* ----- Backgrounds & text ----- */
     --background: #ff0004;      /* The color behind the whole page (dark navy). */
     --surface: #7e0b0b;         /* The color of the big cards: the chat box. */
     --surface-2: #ffffff;       /* A slightly lighter color for "inner" areas: the bot's message bubbles and the typing boxes. */
-    --text-primary: #ce0202;    /* Main text color (almost white). If you make the backgrounds light, make this dark! */
+    --text-primary: #c10e0e;    /* Main text color (almost white). If you make the backgrounds light, make this dark! */
     --text-secondary: #ffffff;  /* Softer text color (light lavender) for labels and small notes. */
 
     /* ----- The emoji your assistant uses as its face ----- */
@@ -142,7 +142,7 @@ body {
        radial-gradient(SIZE at LEFT-POSITION TOP-POSITION, GLOW COLOR, fades to transparent by X%).
        The first glow in the list is drawn on top. */
     background:
-        radial-gradient(60rem 60rem at 12% -10%, rgba(0, 42, 255, 0.35), transparent 60%),  /* Purple glow peeking in from the top-left. */
+        radial-gradient(60rem 60rem at 12% -10%, rgba(255, 0, 0, 0.644), transparent 60%),  /* Purple glow peeking in from the top-left. */
         radial-gradient(50rem 50rem at 110% 10%, rgba(255, 0, 0, 0.28), transparent 55%), /* Pink glow from just off the right edge. */
         radial-gradient(45rem 45rem at 50% 120%, rgba(12, 142, 255, 0.14), transparent 60%),/* Faint yellow glow from below the bottom. */
         var(--background);       /* The solid background color underneath all the glows. */
@@ -228,11 +228,11 @@ body {
 /* The big title ("Chatbot"). */
 .header h1 {
     position: relative;         /* Keeps the title above the shine layer. */
-    font-family: 'Baloo 2', 'Nunito', sans-serif; /* A rounder, bolder font for the title. Baloo 2 is loaded from Google Fonts in index.html. */
+    font-family: 'Asimovian', 'Nunito', sans-serif; /* A rounder, bolder font for the title. Baloo 2 is loaded from Google Fonts in index.html. */
     font-size: 2.6rem;          /* Title size. */
     font-weight: 800;           /* How thick the letters are: 400 is normal, 700 is bold, 800 is extra bold. */
     letter-spacing: 0.5px;      /* Adds a little extra space between letters. */
-    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.3); /* A soft shadow behind the letters: 0 sideways, 3px down, 10px blur, light black. */
+    text-shadow: 0 3px 10px rgba(255, 76, 91, 0.755); /* A soft shadow behind the letters: 0 sideways, 3px down, 10px blur, light black. */
 }
 
 /* The line under the title ("Built by: ..."). */
@@ -265,13 +265,13 @@ body {
     height: 9px;                /* Dot height. */
     border-radius: 50%;         /* Makes it round. */
     background: #ff0000;        /* Bright green. Try #ff4d4d for red. */
-    box-shadow: 0 0 0 0 rgba(67, 245, 160, 0.7); /* A green glow ring that starts with size 0 (the pulse animation grows it). */
+    box-shadow: 0 0 0 0 rgba(147, 29, 37, 0.81); /* A green glow ring that starts with size 0 (the pulse animation grows it). */
     animation: pulse 2s infinite; /* Runs the "pulse" animation below every 2 seconds, forever. */
 }
 
 /* The glowing ring that grows out of the green dot and fades away. */
 @keyframes pulse {
-    0% { box-shadow: 0 0 0 0 rgba(67, 245, 160, 0.7); }  /* Start: no ring, fairly solid green. */
+    0% { box-shadow: 0 0 0 0 rgba(255, 54, 39, 0.856); }  /* Start: no ring, fairly solid green. */
     70% { box-shadow: 0 0 0 8px rgba(67, 245, 160, 0); } /* Grow the ring to 8px wide while fading it to invisible. */
     100% { box-shadow: 0 0 0 0 rgba(67, 245, 160, 0); }  /* Reset to no ring, ready to pulse again. */
 }
@@ -294,7 +294,7 @@ body {
    A comma between selectors means "apply this to BOTH". */
 .config-panel,
 .chat-container {
-    background: linear-gradient(180deg, rgba(18, 83, 173, 0.06), rgba(255, 255, 255, 0.02)), var(--surface); /* A faint white sheen fading from top to bottom (180deg), on top of the surface color. */
+    background: linear-gradient(180deg, rgba(255, 13, 66, 0.752), rgba(255, 35, 35, 0)), var(--surface); /* A faint white sheen fading from top to bottom (180deg), on top of the surface color. */
     border: 1px solid var(--border); /* A thin outline around the card. */
     border-radius: 20px;        /* Rounded corners. 0 = sharp corners, bigger = rounder. */
     box-shadow: var(--shadow);  /* The shadow under the card. */
@@ -351,7 +351,7 @@ body {
 /* The gray hint text shown in an empty box. */
 .config-section input::placeholder,
 .config-section textarea::placeholder {
-    color: rgba(192, 25, 195, 0.6); /* Lavender at 60% solid, so it looks faded compared to real text. */
+    color: rgba(122, 13, 29, 0.6); /* Lavender at 60% solid, so it looks faded compared to real text. */
 }
 
 /* How a box looks while you are typing in it (:focus). */
@@ -360,7 +360,7 @@ body {
     outline: none;              /* Removes the browser's default outline (we draw our own below). */
     border-color: var(--primary-color); /* The border turns your primary color. */
     background: #00ff66;        /* The fill gets slightly darker. */
-    box-shadow: 0 0 0 4px rgba(139, 92, 255, 0.22); /* A soft 4px purple glow ring around the box. */
+    box-shadow: 0 0 0 4px rgba(255, 92, 92, 0.314); /* A soft 4px purple glow ring around the box. */
 }
 
 /* Extra rules just for the big multi-line box (System Prompt). */
@@ -377,8 +377,8 @@ body {
    matter if you bring it back.
    ===================================================================== */
 .info-box {
-    background: linear-gradient(135deg, rgba(139, 92, 255, 0.18), rgba(224, 92, 200, 0.14)); /* A faint purple-to-pink diagonal fill. */
-    border: 1px solid rgba(139, 92, 255, 0.4); /* A thin purple outline. */
+    background: linear-gradient(135deg, rgb(255, 55, 55), rgba(224, 92, 200, 0.14)); /* A faint purple-to-pink diagonal fill. */
+    border: 1px solid rgba(100, 5, 5, 0.4); /* A thin purple outline. */
     border-radius: 14px;        /* Rounded corners. */
     padding: 1rem 1.1rem;       /* Space inside the box. */
     margin-bottom: 1.35rem;     /* Space under the box. */
@@ -436,10 +436,10 @@ body {
     align-self: flex-end;       /* Pushes your messages to the right side. */
     margin-left: auto;          /* Also pushes it right, as a backup. */
     background: var(--brand-gradient); /* Fills your bubble with the brand gradient. Try var(--accent) for a solid color. */
-    color: #fff;                /* White text. */
+    color: #cf0d0d;                /* White text. */
     font-weight: 600;           /* Semi-bold text. */
     border-bottom-right-radius: 6px; /* Makes the bottom-right corner less round, like a speech-bubble "tail". */
-    box-shadow: 0 8px 18px rgba(139, 92, 255, 0.35); /* A purple glow under the bubble. */
+    box-shadow: 0 8px 18px rgba(235, 38, 38, 0.936); /* A purple glow under the bubble. */
 }
 
 /* Assistant bubble: glassy card with a floating avatar face */
@@ -464,7 +464,7 @@ body {
     font-size: 1.25rem;         /* Size of the emoji. */
     border-radius: 50%;         /* Makes the face background a circle. */
     background: var(--brand-gradient); /* Fills the circle with your brand gradient. */
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35); /* Soft shadow under the circle. */
+    box-shadow: 0 6px 14px rgba(180, 8, 8, 0.856); /* Soft shadow under the circle. */
 }
 /* Picture version: uncomment the rule below (and set --bot-face to a
    url() above). Leave the emoji rule above alone: this rule comes later
@@ -496,7 +496,7 @@ body {
     font-size: 0.85rem;         /* Smaller text. */
     font-weight: 700;           /* Bold. */
     color: var(--text-secondary); /* Softer text color. */
-    background: rgba(255, 255, 255, 0.05); /* A very faint white fill. */
+    background: rgba(255, 93, 93, 0.05); /* A very faint white fill. */
     border: 1px dashed var(--border); /* A thin DASHED outline. Try dotted or solid. */
     border-radius: 999px;       /* Pill shape. */
     padding: 0.4rem 1rem;       /* Space inside the pill. */
@@ -535,14 +535,14 @@ body {
 .input-area input:focus {
     outline: none;              /* Removes the browser's default outline. */
     border-color: var(--primary-color); /* The border turns your primary color. */
-    box-shadow: 0 0 0 4px rgba(117, 93, 176, 0.22); /* A soft 4px purple glow ring. */
+    box-shadow: 0 0 0 4px rgba(255, 5, 30, 0.22); /* A soft 4px purple glow ring. */
 }
 
 /* Every button on the page (right now, just "Send"). */
 button {
     padding: 0.9rem 1.7rem;     /* Space inside the button: makes it bigger or smaller. */
     background: var(--brand-gradient); /* Button fill. */
-    color: #fff;                /* White button text. */
+    color: #ab0000;                /* White button text. */
     border: none;               /* Removes the browser's default gray border. */
     border-radius: 999px;       /* Pill shape. */
     font-family: 'Nunito', sans-serif; /* Button font. */
@@ -551,13 +551,13 @@ button {
     letter-spacing: 0.4px;      /* A little extra space between letters. */
     cursor: pointer;            /* Shows the pointing-hand mouse cursor over the button. */
     transition: transform var(--transition-speed), box-shadow var(--transition-speed), opacity var(--transition-speed); /* Smoothly animates the lift, the glow and the fading below. */
-    box-shadow: 0 8px 18px rgba(139, 92, 255, 0.4); /* A purple glow under the button. */
+    box-shadow: 0 8px 18px rgba(187, 42, 64, 0.774); /* A purple glow under the button. */
 }
 
 /* When the mouse is over the button. */
 button:hover {
-    transform: translateY(-2px); /* Lifts the button up 2px. */
-    box-shadow: 0 12px 24px rgba(224, 92, 200, 0.45); /* Swaps to a bigger, pink glow. */
+    transform: translateY(-5px); /* Lifts the button up 2px. */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45); /* Swaps to a bigger, pink glow. */
 }
 
 button:active { transform: translateY(0); } /* While you are clicking, the button drops back down, so it feels pressed. */
